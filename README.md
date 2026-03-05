@@ -26,6 +26,9 @@ npx @socialneuron/mcp-server setup
 | 6 | [Growth Loop Analysis](./growth-loop-analysis/) | Analyze performance and get smarter content ideas | Starter | ~2 |
 | 7 | [Autopilot Automation](./autopilot-automation/) | Set up a hands-free content engine | Pro | ~5/run |
 | 8 | [YouTube to TikTok Repurpose](./youtube-to-tiktok-repurpose/) | Repurpose long-form video into short-form clips | Starter | ~5-8 |
+| 9 | [Instagram Carousel](./instagram-carousel/) | Create a multi-slide Instagram carousel from a topic | Starter | ~3-5 |
+| 10 | [Comment Moderation](./comment-moderation/) | Monitor, classify, and auto-respond to comments | Starter | ~1-2 |
+| 11 | [YouTube Channel Health](./youtube-channel-health/) | Analyze your YouTube performance and plan next videos | Starter | ~2 |
 
 ## The Closed Loop
 
@@ -56,8 +59,12 @@ Social Neuron exposes 50+ MCP tools that Claude Code calls on your behalf. When 
 | **Quality** | `quality_check`, `quality_check_plan` | Score content before publishing |
 | **Content** | `generate_video`, `generate_image`, `create_storyboard` | Create visual assets |
 | **Autopilot** | `list_autopilot_configs`, `update_autopilot_config`, `get_autopilot_status` | Configure automated content pipelines |
+| **Comments** | `list_comments`, `reply_to_comment`, `moderate_comment`, `post_comment`, `delete_comment` | Monitor, respond to, and moderate comments |
+| **Carousels** | `generate_carousel` | Create multi-slide Instagram/LinkedIn carousels |
+| **YouTube** | `fetch_youtube_analytics` | Pull YouTube channel analytics and video metrics |
 | **Extraction** | `extract_url_content` | Pull content from URLs for repurposing |
 | **Growth Loop** | `get_loop_summary`, `get_ideation_context` | See how analytics improve ideation |
+| **Credits** | `get_credit_balance`, `get_budget_status` | Check credits and budget usage |
 
 ## Links
 
