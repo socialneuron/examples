@@ -78,7 +78,7 @@ The autopilot respects all safety rails — content goes through the same qualit
 
 ```bash
 # In Claude Code with Social Neuron MCP server installed:
-/social-neuron Configure autopilot to create and post 3 times per week on YouTube and TikTok
+/socialneuron Configure autopilot to create and post 3 times per week on YouTube and TikTok
 ```
 
 **Variations:**

@@ -85,7 +85,7 @@ One prompt runs the full analysis pipeline.
 
 ```bash
 # In Claude Code with Social Neuron MCP server installed:
-/social-neuron Give me a health check on my YouTube channel and tell me what to create next
+/socialneuron Give me a health check on my YouTube channel and tell me what to create next
 ```
 
 **Variations:**

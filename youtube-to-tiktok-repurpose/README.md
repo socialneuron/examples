@@ -76,7 +76,7 @@ One prompt handles the full pipeline.
 
 ```bash
 # In Claude Code with Social Neuron MCP server installed:
-/social-neuron Take my latest YouTube video and create 3 TikTok clips from it — URL: [YOUR_VIDEO_URL]
+/socialneuron Take my latest YouTube video and create 3 TikTok clips from it — URL: [YOUR_VIDEO_URL]
 ```
 
 **Variations:**

@@ -84,7 +84,7 @@ Generate Script ──→ Create Storyboard ──→ Generate Frames ──→ 
 
 ```bash
 # In Claude Code with Social Neuron MCP server installed:
-/social-neuron Create a 30-second product demo storyboard for [YOUR PRODUCT]
+/socialneuron Create a 30-second product demo storyboard for [YOUR PRODUCT]
 ```
 
 **Variations:**

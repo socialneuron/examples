@@ -78,7 +78,7 @@ This is the **closed loop**: Publish → Measure → Learn → Create smarter �
 
 ```bash
 # In Claude Code with Social Neuron MCP server installed:
-/content-analyze Show me how my content is performing and what I should create next
+/socialneuron Show me how my content is performing and what I should create next
 ```
 
 **Follow-ups to try:**
