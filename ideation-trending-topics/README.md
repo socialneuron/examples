@@ -60,7 +60,7 @@ The key insight: ideas aren't generated in a vacuum. They're shaped by your bran
 
 ```bash
 # In Claude Code with Social Neuron MCP server installed:
-/social-neuron generate 10 content ideas about [YOUR TOPIC] based on what's trending this week
+/socialneuron generate 10 content ideas about [YOUR TOPIC] based on what's trending this week
 ```
 
 ---

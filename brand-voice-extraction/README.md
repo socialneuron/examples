@@ -67,7 +67,7 @@ This is the **Brand Brain pervasive pipeline** — extract once, apply everywher
 
 ```bash
 # In Claude Code with Social Neuron MCP server installed:
-/brand-voice extract brand voice from https://yourwebsite.com
+/socialneuron extract brand voice from https://yourwebsite.com
 ```
 
 **Follow-up ideas:**

@@ -47,24 +47,36 @@ Performance data feeds back into ideation — so every cycle produces smarter co
 
 Social Neuron exposes 50+ MCP tools that Claude Code calls on your behalf. When you type a prompt, Claude orchestrates a pipeline of tools — fetching trends, applying your brand voice, generating content, checking quality, and scheduling posts — all in one conversation.
 
-### Tool Categories
+### Tool Categories (51 tools)
 
 | Category | Tools | What They Do |
 |----------|-------|-------------|
-| **Ideation** | `generate_content`, `fetch_trends`, `adapt_content` | Generate ideas, fetch trends, adapt for platforms |
-| **Brand** | `extract_brand`, `get_brand_profile`, `save_brand_profile` | Extract, store, and apply brand identity |
-| **Planning** | `plan_content_week`, `save_content_plan`, `schedule_content_plan` | Plan, save, approve, and schedule content |
-| **Distribution** | `schedule_post`, `list_connected_accounts`, `find_next_slots` | Publish and schedule across platforms |
-| **Analytics** | `fetch_analytics`, `get_performance_insights`, `get_best_posting_times` | Pull performance data and extract insights |
-| **Quality** | `quality_check`, `quality_check_plan` | Score content before publishing |
-| **Content** | `generate_video`, `generate_image`, `create_storyboard` | Create visual assets |
-| **Autopilot** | `list_autopilot_configs`, `update_autopilot_config`, `get_autopilot_status` | Configure automated content pipelines |
-| **Comments** | `list_comments`, `reply_to_comment`, `moderate_comment`, `post_comment`, `delete_comment` | Monitor, respond to, and moderate comments |
-| **Carousels** | `generate_carousel` | Create multi-slide Instagram/LinkedIn carousels |
+| **Ideation** | `generate_content`, `fetch_trends`, `adapt_content`, `get_ideation_context` | Generate ideas, fetch trends, adapt for platforms, get context for smarter ideation |
+| **Brand** | `extract_brand`, `get_brand_profile`, `save_brand_profile`, `update_platform_voice` | Extract, store, apply brand identity, and tune voice per platform |
+| **Content** | `generate_video`, `generate_image`, `generate_voiceover`, `generate_carousel`, `create_storyboard`, `check_status` | Create videos, images, voiceovers, carousels, storyboards, and check async job status |
+| **Planning** | `plan_content_week`, `save_content_plan`, `get_content_plan`, `update_content_plan`, `schedule_content_plan`, `submit_content_plan_for_approval` | Plan, save, retrieve, update, schedule, and submit content plans |
+| **Plan Approvals** | `create_plan_approvals`, `list_plan_approvals`, `respond_plan_approval` | Create, list, and approve/reject/edit plan items |
+| **Distribution** | `schedule_post`, `list_connected_accounts`, `list_recent_posts`, `find_next_slots` | Publish, schedule, list accounts, view recent posts, find optimal time slots |
+| **Analytics** | `fetch_analytics`, `refresh_platform_analytics` | Pull performance data and refresh platform metrics |
+| **Insights** | `get_performance_insights`, `get_best_posting_times` | Extract insights from analytics and find optimal posting times |
+| **Quality** | `quality_check`, `quality_check_plan` | Score content and plans before publishing |
+| **Comments** | `list_comments`, `reply_to_comment`, `post_comment`, `moderate_comment`, `delete_comment` | Monitor, respond to, and moderate comments |
+| **Autopilot** | `list_autopilot_configs`, `update_autopilot_config`, `get_autopilot_status` | Configure and monitor automated content pipelines |
 | **YouTube** | `fetch_youtube_analytics` | Pull YouTube channel analytics and video metrics |
 | **Extraction** | `extract_url_content` | Pull content from URLs for repurposing |
-| **Growth Loop** | `get_loop_summary`, `get_ideation_context` | See how analytics improve ideation |
-| **Credits** | `get_credit_balance`, `get_budget_status` | Check credits and budget usage |
+| **Remotion** | `list_compositions`, `render_demo_video` | List video compositions and render demo videos |
+| **Screenshot** | `capture_screenshot`, `capture_app_page` | Capture screenshots of URLs and app pages |
+| **Growth Loop** | `get_loop_summary` | See how analytics feed back into ideation |
+| **Credits** | `get_credit_balance`, `get_budget_status` | Check credit balance and budget usage |
+| **Usage** | `get_mcp_usage` | View MCP server usage statistics |
+
+## Version Compatibility
+
+These examples are tested against `@socialneuron/mcp-server` v1.2.x. If you're using an older version, some tools (like `generate_carousel`, `create_plan_approvals`, or `get_mcp_usage`) may not be available. Update with:
+
+```bash
+npx @socialneuron/mcp-server setup
+```
 
 ## Links
 

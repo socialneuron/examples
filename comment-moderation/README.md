@@ -82,7 +82,7 @@ One prompt triggers the full moderation pipeline.
 
 ```bash
 # In Claude Code with Social Neuron MCP server installed:
-/social-neuron Check my recent comments and handle them — reply to questions, hide spam
+/socialneuron Check my recent comments and handle them — reply to questions, hide spam
 ```
 
 **Variations:**
