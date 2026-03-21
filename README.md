@@ -45,7 +45,7 @@ Performance data feeds back into ideation — so every cycle produces smarter co
 
 ## How It Works
 
-Social Neuron exposes 50+ MCP tools that Claude Code calls on your behalf. When you type a prompt, Claude orchestrates a pipeline of tools — fetching trends, applying your brand voice, generating content, checking quality, and scheduling posts — all in one conversation.
+Social Neuron exposes 52 MCP tools that Claude Code calls on your behalf. When you type a prompt, Claude orchestrates a pipeline of tools — fetching trends, applying your brand voice, generating content, checking quality, and scheduling posts — all in one conversation.
 
 ### Tool Categories (51 tools)
 
@@ -70,9 +70,18 @@ Social Neuron exposes 50+ MCP tools that Claude Code calls on your behalf. When 
 | **Credits** | `get_credit_balance`, `get_budget_status` | Check credit balance and budget usage |
 | **Usage** | `get_mcp_usage` | View MCP server usage statistics |
 
+## More Examples
+
+For code-based examples (REST API, TypeScript SDK, CLI scripts), see the [mcp-server/examples](https://github.com/socialneuron/mcp-server/tree/main/examples) directory:
+
+- **REST API** — 8 curl examples for content generation, video, scheduling, analytics, comments, brand extraction
+- **TypeScript SDK** — 5 examples with `@socialneuron/sdk` (coming soon)
+- **CLI** — 4 shell scripts for terminal workflows and CI/CD pipelines
+- **MCP Prompts** — Structured prompt templates for AI agents
+
 ## Version Compatibility
 
-These examples are tested against `@socialneuron/mcp-server` v1.2.x. If you're using an older version, some tools (like `generate_carousel`, `create_plan_approvals`, or `get_mcp_usage`) may not be available. Update with:
+These examples are tested against `@socialneuron/mcp-server` v1.6.x (52 tools). Update with:
 
 ```bash
 npx @socialneuron/mcp-server setup
@@ -82,6 +91,7 @@ npx @socialneuron/mcp-server setup
 
 - [Social Neuron](https://socialneuron.com) — The platform
 - [MCP Server](https://www.npmjs.com/package/@socialneuron/mcp-server) — npm package
+- [Code Examples](https://github.com/socialneuron/mcp-server/tree/main/examples) — REST, SDK, CLI examples
 - [Pricing](https://socialneuron.com/pricing) — Plans and credits
 - [Claude Code](https://claude.com/claude-code) — The AI coding assistant
 
