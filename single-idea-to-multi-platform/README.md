@@ -2,7 +2,7 @@
 
 Write one prompt. Get five posts — each adapted for a different platform's format, audience, and best practices.
 
-> **Plan**: Free (5 generations/day) | **Credits**: ~3-5 | [Pricing](https://socialneuron.com/pricing)
+> **Plan**: Pro | **Credits**: ~3-5 | [Pricing](https://socialneuron.com/pricing)
 
 ## Example Output
 
@@ -76,8 +76,8 @@ The adaptation isn't just reformatting — each platform gets a genuinely differ
 ## Try It Yourself
 
 ```bash
-# In Claude Code with Social Neuron MCP server installed:
-/post Create a post about [YOUR TOPIC]
+# In Claude Code with the Social Neuron MCP server connected, paste:
+Create a post about [YOUR TOPIC]
 ```
 
 **Pro tip:** After generating, you can ask Claude to schedule all posts with optimal timing:

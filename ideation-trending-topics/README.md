@@ -2,7 +2,7 @@
 
 Use Social Neuron's trend engine and Brand Brain to generate content ideas that are both timely and on-brand.
 
-> **Plan**: Free (5 generations/day) | **Credits**: ~2 | [Pricing](https://socialneuron.com/pricing)
+> **Plan**: Pro | **Credits**: ~2 | [Pricing](https://socialneuron.com/pricing)
 
 ## Example Output
 
@@ -59,8 +59,8 @@ The key insight: ideas aren't generated in a vacuum. They're shaped by your bran
 ## Try It Yourself
 
 ```bash
-# In Claude Code with Social Neuron MCP server installed:
-/socialneuron generate 10 content ideas about [YOUR TOPIC] based on what's trending this week
+# In Claude Code with the Social Neuron MCP server connected, paste:
+Generate 10 content ideas about [YOUR TOPIC] based on what's trending this week
 ```
 
 ---

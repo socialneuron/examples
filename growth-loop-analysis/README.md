@@ -2,7 +2,7 @@
 
 See how your content performs, then generate new ideas informed by what actually works — the Growth Loop in action.
 
-> **Plan**: Starter | **Credits**: ~2 | **Requires**: 1+ connected platform | [Pricing](https://socialneuron.com/pricing)
+> **Plan**: Pro | **Credits**: ~2 | **Requires**: 1+ connected platform | [Pricing](https://socialneuron.com/pricing)
 
 ## Example Output
 
@@ -77,8 +77,8 @@ This is the **closed loop**: Publish → Measure → Learn → Create smarter �
 ## Try It Yourself
 
 ```bash
-# In Claude Code with Social Neuron MCP server installed:
-/socialneuron Show me how my content is performing and what I should create next
+# In Claude Code with the Social Neuron MCP server connected, paste:
+Show me how my content is performing and what I should create next
 ```
 
 **Follow-ups to try:**

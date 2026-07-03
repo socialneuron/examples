@@ -2,7 +2,7 @@
 
 Turn your website into a structured brand identity — voice, tone, messaging pillars, audience personas — that enriches every piece of content Social Neuron creates.
 
-> **Plan**: Free (5 generations/day) | **Credits**: ~1 | [Pricing](https://socialneuron.com/pricing)
+> **Plan**: Pro | **Credits**: ~1 | [Pricing](https://socialneuron.com/pricing)
 
 ## Example Output
 
@@ -66,8 +66,8 @@ This is the **Brand Brain pervasive pipeline** — extract once, apply everywher
 ## Try It Yourself
 
 ```bash
-# In Claude Code with Social Neuron MCP server installed:
-/socialneuron extract brand voice from https://yourwebsite.com
+# In Claude Code with the Social Neuron MCP server connected, paste:
+Extract brand voice from https://yourwebsite.com
 ```
 
 **Follow-up ideas:**

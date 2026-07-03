@@ -2,7 +2,7 @@
 
 Turn a topic into a multi-slide Instagram carousel — complete with slide copy, visual direction, and captions.
 
-> **Plan**: Starter | **Credits**: ~3-5 | [Pricing](https://socialneuron.com/pricing)
+> **Plan**: Pro | **Credits**: ~3-5 | [Pricing](https://socialneuron.com/pricing)
 
 ## Example Output
 
@@ -87,8 +87,8 @@ One prompt handles the full pipeline.
 ## Try It Yourself
 
 ```bash
-# In Claude Code with Social Neuron MCP server installed:
-/post Create an Instagram carousel about [YOUR TOPIC]
+# In Claude Code with the Social Neuron MCP server connected, paste:
+Create an Instagram carousel about [YOUR TOPIC]
 ```
 
 **Pro tip:** Carousels get 3x more engagement than single images on Instagram. Use them for educational content, listicles, and step-by-step guides.

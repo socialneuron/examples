@@ -2,7 +2,7 @@
 
 Go from blank calendar to a complete, quality-checked, scheduled content week — with optimal posting times and approval workflows.
 
-> **Plan**: Starter | **Credits**: ~10-15 | **Requires**: 1+ connected platform | [Pricing](https://socialneuron.com/pricing)
+> **Plan**: Pro | **Credits**: ~10-15 | **Requires**: 1+ connected platform | [Pricing](https://socialneuron.com/pricing)
 
 ## Example Output
 
@@ -78,8 +78,8 @@ Brand Context ──→ Plan Week ──→ Quality Gate ──→ Review ──
 ## Try It Yourself
 
 ```bash
-# In Claude Code with Social Neuron MCP server installed:
-/plan-week Plan next week's content for [YOUR BUSINESS/PRODUCT]
+# In Claude Code with the Social Neuron MCP server connected, paste:
+Plan next week's content for [YOUR BUSINESS/PRODUCT]
 ```
 
 **Variations:**

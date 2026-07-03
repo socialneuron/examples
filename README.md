@@ -14,21 +14,23 @@ No code required — the prompts ARE the interface.
 npx @socialneuron/mcp-server setup
 ```
 
+These examples use plain Claude Code prompts so Claude can call the MCP tools. Slash commands such as `/post` and `/plan-week` require a separate Claude Code skill and are not installed by the npm MCP package.
+
 ## Examples
 
 | # | Example | What It Does | Min Plan | Est. Credits |
 |---|---------|-------------|----------|-------------|
-| 1 | [Ideation: Trending Topics](./ideation-trending-topics/) | Generate 10 content ideas from what's trending | Free | ~2 |
-| 2 | [Brand Voice Extraction](./brand-voice-extraction/) | Extract and store your brand identity from a website | Free | ~1 |
-| 3 | [Single Idea to Multi-Platform](./single-idea-to-multi-platform/) | Turn one idea into 5 platform-native posts | Free | ~3-5 |
-| 4 | [Weekly Content Plan](./weekly-content-plan/) | Plan and schedule a full week of content | Starter | ~10-15 |
+| 1 | [Ideation: Trending Topics](./ideation-trending-topics/) | Generate 10 content ideas from what's trending | Pro | ~2 |
+| 2 | [Brand Voice Extraction](./brand-voice-extraction/) | Extract and store your brand identity from a website | Pro | ~1 |
+| 3 | [Single Idea to Multi-Platform](./single-idea-to-multi-platform/) | Turn one idea into 5 platform-native posts | Pro | ~3-5 |
+| 4 | [Weekly Content Plan](./weekly-content-plan/) | Plan and schedule a full week of content | Pro | ~10-15 |
 | 5 | [Storyboard from Script](./storyboard-from-script/) | Script to visual storyboard to video | Pro | ~15-30 |
-| 6 | [Growth Loop Analysis](./growth-loop-analysis/) | Analyze performance and get smarter content ideas | Starter | ~2 |
+| 6 | [Growth Loop Analysis](./growth-loop-analysis/) | Analyze performance and get smarter content ideas | Pro | ~2 |
 | 7 | [Autopilot Automation](./autopilot-automation/) | Set up a hands-free content engine | Pro | ~5/run |
-| 8 | [YouTube to TikTok Repurpose](./youtube-to-tiktok-repurpose/) | Repurpose long-form video into short-form clips | Starter | ~5-8 |
-| 9 | [Instagram Carousel](./instagram-carousel/) | Create a multi-slide Instagram carousel from a topic | Starter | ~3-5 |
-| 10 | [Comment Moderation](./comment-moderation/) | Monitor, classify, and auto-respond to comments | Starter | ~1-2 |
-| 11 | [YouTube Channel Health](./youtube-channel-health/) | Analyze your YouTube performance and plan next videos | Starter | ~2 |
+| 8 | [YouTube to TikTok Repurpose](./youtube-to-tiktok-repurpose/) | Repurpose long-form video into short-form clips | Pro | ~5-8 |
+| 9 | [Instagram Carousel](./instagram-carousel/) | Create a multi-slide Instagram carousel from a topic | Pro | ~3-5 |
+| 10 | [Comment Moderation](./comment-moderation/) | Monitor, classify, and auto-respond to comments | Pro | ~1-2 |
+| 11 | [YouTube Channel Health](./youtube-channel-health/) | Analyze your YouTube performance and plan next videos | Pro | ~2 |
 
 ## The Closed Loop
 
@@ -45,9 +47,9 @@ Performance data feeds back into ideation — so every cycle produces smarter co
 
 ## How It Works
 
-Social Neuron exposes 52 MCP tools that Claude Code calls on your behalf. When you type a prompt, Claude orchestrates a pipeline of tools — fetching trends, applying your brand voice, generating content, checking quality, and scheduling posts — all in one conversation.
+Social Neuron exposes 96 tools (94 exposed remotely) that Claude Code calls on your behalf. When you type a prompt, Claude orchestrates a pipeline of tools — fetching trends, applying your brand voice, generating content, checking quality, and scheduling posts — all in one conversation.
 
-### Tool Categories (51 tools)
+### Tool Categories (96 tools)
 
 | Category | Tools | What They Do |
 |----------|-------|-------------|
@@ -72,16 +74,15 @@ Social Neuron exposes 52 MCP tools that Claude Code calls on your behalf. When y
 
 ## More Examples
 
-For code-based examples (REST API, TypeScript SDK, CLI scripts), see the [mcp-server/examples](https://github.com/socialneuron/mcp-server/tree/main/examples) directory:
+For code-based examples (REST API, CLI scripts, MCP prompts), see the [mcp-server/examples](https://github.com/socialneuron/mcp-server/tree/main/examples) directory:
 
 - **REST API** — 8 curl examples for content generation, video, scheduling, analytics, comments, brand extraction
-- **TypeScript SDK** — 5 examples with `@socialneuron/sdk` (coming soon)
 - **CLI** — 4 shell scripts for terminal workflows and CI/CD pipelines
 - **MCP Prompts** — Structured prompt templates for AI agents
 
 ## Version Compatibility
 
-These examples are tested against `@socialneuron/mcp-server` v1.6.x (52 tools). Update with:
+These examples are tested against the `@socialneuron/mcp-server` 1.7.x line. Update with:
 
 ```bash
 npx @socialneuron/mcp-server setup
@@ -91,7 +92,7 @@ npx @socialneuron/mcp-server setup
 
 - [Social Neuron](https://socialneuron.com) — The platform
 - [MCP Server](https://www.npmjs.com/package/@socialneuron/mcp-server) — npm package
-- [Code Examples](https://github.com/socialneuron/mcp-server/tree/main/examples) — REST, SDK, CLI examples
+- [Code Examples](https://github.com/socialneuron/mcp-server/tree/main/examples) — REST, CLI, and MCP prompt examples
 - [Pricing](https://socialneuron.com/pricing) — Plans and credits
 - [Claude Code](https://claude.com/claude-code) — The AI coding assistant
 

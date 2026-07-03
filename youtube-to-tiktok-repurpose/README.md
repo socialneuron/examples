@@ -2,7 +2,7 @@
 
 Take a long-form YouTube video and automatically extract the best moments as short-form TikTok clips — each adapted for vertical format and TikTok's audience.
 
-> **Plan**: Starter | **Credits**: ~5-8 | **Requires**: TikTok connected | [Pricing](https://socialneuron.com/pricing)
+> **Plan**: Pro | **Credits**: ~5-8 | **Requires**: TikTok connected | [Pricing](https://socialneuron.com/pricing)
 
 ## Example Output
 
@@ -75,8 +75,8 @@ One prompt handles the full pipeline.
 ## Try It Yourself
 
 ```bash
-# In Claude Code with Social Neuron MCP server installed:
-/socialneuron Take my latest YouTube video and create 3 TikTok clips from it — URL: [YOUR_VIDEO_URL]
+# In Claude Code with the Social Neuron MCP server connected, paste:
+Take my latest YouTube video and create 3 TikTok clips from it. URL: [YOUR_VIDEO_URL]
 ```
 
 **Variations:**

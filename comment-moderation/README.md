@@ -2,7 +2,7 @@
 
 Monitor, classify, and respond to comments across all your platforms — flag spam, auto-reply to common questions, and surface high-value engagement.
 
-> **Plan**: Starter | **Credits**: ~1-2 | **Requires**: 1+ connected platform | [Pricing](https://socialneuron.com/pricing)
+> **Plan**: Pro | **Credits**: ~1-2 | **Requires**: 1+ connected platform | [Pricing](https://socialneuron.com/pricing)
 
 ## Example Output
 
@@ -81,8 +81,8 @@ One prompt triggers the full moderation pipeline.
 ## Try It Yourself
 
 ```bash
-# In Claude Code with Social Neuron MCP server installed:
-/socialneuron Check my recent comments and handle them — reply to questions, hide spam
+# In Claude Code with the Social Neuron MCP server connected, paste:
+Check my recent comments and handle them: reply to questions and hide spam
 ```
 
 **Variations:**

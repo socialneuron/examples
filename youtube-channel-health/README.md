@@ -2,7 +2,7 @@
 
 Pull your YouTube analytics, identify what's working, and get data-driven recommendations for your next videos.
 
-> **Plan**: Starter | **Credits**: ~2 | **Requires**: YouTube connected | [Pricing](https://socialneuron.com/pricing)
+> **Plan**: Pro | **Credits**: ~2 | **Requires**: YouTube connected | [Pricing](https://socialneuron.com/pricing)
 
 ## Example Output
 
@@ -84,8 +84,8 @@ One prompt runs the full analysis pipeline.
 ## Try It Yourself
 
 ```bash
-# In Claude Code with Social Neuron MCP server installed:
-/socialneuron Give me a health check on my YouTube channel and tell me what to create next
+# In Claude Code with the Social Neuron MCP server connected, paste:
+Give me a health check on my YouTube channel and tell me what to create next
 ```
 
 **Variations:**
