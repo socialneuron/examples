@@ -1,67 +1,56 @@
-# Generate 10 Content Ideas from Trending Topics
+# Generate Content Ideas from Trending Topics
 
-Use Social Neuron's trend engine and Brand Brain to generate content ideas that are both timely and on-brand.
+Use current trends and your brand profile to get content ideas that are timely and on-brand.
 
-> **Plan**: Pro | **Credits**: ~2 | [Pricing](https://socialneuron.com/pricing)
+> **Plan**: Pro | **Credits**: 1-3 per draft | [Pricing](https://socialneuron.com/pricing)
 
 ## Example Output
 
+This is an illustration, not a real result.
+
 ```
-10 Content Ideas for AI Marketing (March 2026)
+Content ideas: AI for small shops
 
-1. "Why Your AI Chatbot Needs a Brand Voice" (How-to, LinkedIn)
-   Viral Score: 8.2 | Engagement Prediction: High
-   Hook: "Most AI chatbots sound like everyone else's..."
+1. "Why your chatbot needs a brand voice" (how-to, LinkedIn)
+   Hook: "Most chatbots sound like everyone else's."
 
-2. "The 3-Minute AI Audit for Your Marketing Stack" (Listicle, X/Twitter)
-   Viral Score: 7.8 | Engagement Prediction: Medium-High
-   Hook: "You're probably paying for 3 AI tools that do the same thing..."
+2. "A 3-minute check of your marketing tools" (list, X)
+   Hook: "You may be paying three times for the same thing."
 
-... (8 more ideas with scores, hooks, and platform recommendations)
+... (8 more ideas)
 ```
 
 ## How It Works
 
-```
-Fetch Trends ──→ Load Brand Context ──→ Generate Ideas
-                   (voice, audience,      (10 scored ideas
-                    past performance)      with hooks)
-```
-
 | Step | What Happens | Tool |
 |------|-------------|------|
-| 1. Fetch trends | Pulls trending topics in your niche from social platforms | `fetch_trends` |
-| 2. Load brand context | Retrieves your Brand Brain (voice, audience, past winners) | `get_ideation_context` |
-| 3. Generate ideas | Produces 10 ideas scored for virality, aligned to your brand | `generate_content` |
+| 1. Fetch trends | Gets trending YouTube videos or rising Google searches. It can also read a feed or web page | `fetch_trends` |
+| 2. Load your context | Gets your brand details and what has worked before | `get_ideation_context` |
+| 3. Write ideas | Drafts ideas and hooks from both | `generate_content` |
 
 ## Prompts Used
 
-> **Prompt 1**: Generate 10 content ideas about AI marketing based on what's trending this week
+> **Prompt 1**: Generate 10 content ideas about AI marketing based on what is trending this week
 
-That's it — one prompt. Social Neuron handles the full pipeline.
+## Good to Know
 
-**Variations to try:**
-> Generate 5 LinkedIn carousel ideas for B2B SaaS founders
->
-> Give me 10 short-form video ideas about fitness trends
->
-> What content should I create this week for my cooking channel?
-
-## What Happens Under the Hood
-
-1. **`fetch_trends`** scans platform APIs for trending topics matching your niche
-2. **`get_ideation_context`** pulls your Brand Brain profile — voice, color palette, messaging pillars — plus your historical performance data (what worked before, what didn't)
-3. **`generate_content`** combines trends + brand context + performance history to generate ideas that are timely, on-brand, and informed by your past engagement data
-4. Each idea gets a **viral score** using a Thompson Sampling bandit engine trained on your content performance
-
-The key insight: ideas aren't generated in a vacuum. They're shaped by your brand identity AND your historical analytics — the Growth Loop in action.
+- Trends come from YouTube and Google searches, not from every social platform.
+- Trend results are kept for an hour. Ask for a fresh pull if you need the latest.
+- Past results only help once you have published posts with numbers behind them.
 
 ## Try It Yourself
 
 ```bash
 # In Claude Code with the Social Neuron MCP server connected, paste:
-Generate 10 content ideas about [YOUR TOPIC] based on what's trending this week
+Generate 10 content ideas about [YOUR TOPIC] based on what is trending this week
 ```
+
+**Variations:**
+> Generate 5 LinkedIn post ideas for B2B founders
+>
+> Give me 10 short video ideas about fitness trends
+>
+> What should I create this week for my cooking channel?
 
 ---
 

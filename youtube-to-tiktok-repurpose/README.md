@@ -1,8 +1,8 @@
-# Repurpose a YouTube Video into TikTok Clips
+# Turn a YouTube Transcript into TikTok Scripts
 
-Take a long-form YouTube video and automatically extract the best moments as short-form TikTok clips — each adapted for vertical format and TikTok's audience.
+Paste the transcript of a long YouTube video and get short TikTok scripts from its best moments, each written for TikTok's audience. You cut or film the clips; Social Neuron writes the scripts and captions and schedules the finished videos.
 
-> **Plan**: Pro | **Credits**: ~5-8 | **Requires**: TikTok connected | [Pricing](https://socialneuron.com/pricing)
+> **Plan**: Pro | **Credits**: 1-3 per draft | **Requires**: TikTok connected | [Pricing](https://socialneuron.com/pricing)
 
 ## Example Output
 
@@ -28,34 +28,29 @@ Clip 3: "The Content Loop Nobody Talks About" (8:30-9:15, 45s)
 ## How It Works
 
 ```
-Extract Content ──→ Identify Moments ──→ Create Scripts ──→ Adapt & Schedule
-  (YouTube URL)      (key timestamps,     (3 short-form     (TikTok format,
+Paste Transcript ─→ Identify Moments ──→ Create Scripts ──→ Adapt & Schedule
+  (with timestamps)  (key timestamps,     (3 short-form     (TikTok format,
                       quotable segments)    scripts)          optimal times)
 ```
 
 | Step | What Happens | Tool |
 |------|-------------|------|
-| 1. Extract content | Pulls transcript and metadata from the YouTube URL | `extract_url_content` |
+| 1. Paste the transcript | Copy it from YouTube's "Show transcript" panel. YouTube links can't be read directly | None |
 | 2. Generate clips | Identifies the most engaging segments and creates short-form scripts | `generate_content` |
 | 3. Adapt for TikTok | Reformats with hooks, captions, hashtags for TikTok | `adapt_content` |
-| 4. Schedule | Posts each clip at optimal times for TikTok engagement | `schedule_post` |
+| 4. Schedule | Posts each finished clip at a time you choose | `schedule_post` |
 
 ## Prompts Used
 
-> **Prompt 1**: Take my latest YouTube video and create 3 TikTok clips from it — here's the URL: https://youtube.com/watch?v=abc123
-
-One prompt handles the full pipeline.
+> **Prompt 1**: Here is the transcript of my latest YouTube video. Write 3 TikTok scripts from its best moments, with captions: [paste transcript]
 
 > **Prompt 2** (optional): Make Clip 2 shorter and add a stronger hook
 
-> **Prompt 3** (schedule): Schedule all 3 clips spread across this week
+> **Prompt 3** (schedule): Here are the 3 finished videos. Schedule them across this week
 
 ## What Happens Under the Hood
 
-1. **`extract_url_content`** processes the YouTube URL:
-   - Pulls the full transcript with timestamps
-   - Extracts video metadata (title, description, tags)
-   - Identifies chapter markers if available
+1. You paste the transcript. Keep the timestamps so each script can point back to the moment it came from.
 
 2. **`generate_content`** analyzes the transcript to find the best clip-worthy moments:
    - **Hook-worthy openers**: Statements that grab attention in 3 seconds
@@ -70,21 +65,21 @@ One prompt handles the full pipeline.
    - Hook placement in first 1-3 seconds
    - CTA style ("Follow for more" vs "Link in bio")
 
-4. **`schedule_post`** queues each clip at times optimized for TikTok engagement, spread across the week to avoid audience fatigue
+4. **`schedule_post`** queues each finished video you supply, spread across the week
 
 ## Try It Yourself
 
 ```bash
 # In Claude Code with the Social Neuron MCP server connected, paste:
-Take my latest YouTube video and create 3 TikTok clips from it. URL: [YOUR_VIDEO_URL]
+Write 3 TikTok scripts with captions from the best moments in this transcript: [PASTE TRANSCRIPT]
 ```
 
 **Variations:**
-> Repurpose this podcast episode into 5 Instagram Reels
+> Turn this podcast transcript into 5 Instagram Reels scripts
 >
-> Turn my YouTube tutorial into a LinkedIn carousel
+> Turn this tutorial transcript into an Instagram carousel
 >
-> Extract the best quotes from this video for X/Twitter posts
+> Extract the best quotes from this transcript for X/Twitter posts
 
 ---
 

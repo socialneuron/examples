@@ -1,99 +1,63 @@
 # YouTube Channel Health Check
 
-Pull your YouTube analytics, identify what's working, and get data-driven recommendations for your next videos.
+Pull your YouTube numbers, see which videos did best, and get ideas for the next ones.
 
-> **Plan**: Pro | **Credits**: ~2 | **Requires**: YouTube connected | [Pricing](https://socialneuron.com/pricing)
+> **Plan**: Pro | **Credits**: 1-3 per idea draft | **Requires**: YouTube connected | [Pricing](https://socialneuron.com/pricing)
 
 ## Example Output
 
+This is an illustration, not a real result.
+
 ```
-YouTube Channel Health — Last 30 Days
-─────────────────────────────────────
-Subscribers: 12,400 (+340 this month)
-Total Views: 89,200 | Watch Hours: 4,120
-Avg View Duration: 4:32 / 8:15 (55%)
+YouTube Channel: 1 to 30 November
+---------------------------------
+Views: 8,920 | Watch time: 24,700 minutes
+Subscribers: +34 gained, 6 lost
+Likes: 310 | Comments: 42 | Shares: 18
 
-Top Performers:
-  1. "5 AI Tools That Actually Save Time" — 18,200 views, 62% retention
-  2. "I Built a Content Calendar in 60s" — 12,100 views, 58% retention
-  3. "The SEO Trick Nobody Talks About" — 9,800 views, 51% retention
+Top videos:
+  1. "5 AI Tools That Save Time"      1,820 views
+  2. "I Planned a Month in an Hour"   1,210 views
+  3. "Three SEO Mistakes"               980 views
 
-Patterns:
-  ✓ How-to videos get 2.8x more views than vlogs
-  ✓ Videos under 10 min have 40% better retention
-  ✓ Thumbnails with text overlays get 1.6x more CTR
-  ✓ Publishing Tuesday/Thursday at 10 AM drives peak engagement
-
-Recommendations:
-  1. Double down on how-to format (your highest performer)
-  2. Keep videos 6-10 minutes (sweet spot for your audience)
-  3. Next video idea: "3 Free AI Tools to Replace Your Entire Marketing Stack"
-     (combines your top topic + winning format)
+Next video idea:
+  "3 Free AI Tools for Small Shops" (follows your top video)
 ```
 
 ## How It Works
 
-```
-Fetch Analytics ──→ Extract Patterns ──→ Get Best Times ──→ Recommendations
-  (views, retention,   (what formats,      (when to           (data-driven
-   subscribers)         topics work)        publish)            video ideas)
-```
-
 | Step | What Happens | Tool |
 |------|-------------|------|
-| 1. Fetch analytics | Pulls YouTube channel metrics — views, retention, subscribers | `fetch_youtube_analytics` |
-| 2. Get insights | Extracts performance patterns across your videos | `get_performance_insights` |
-| 3. Best times | Identifies optimal publishing schedule | `get_best_posting_times` |
-| 4. Generate ideas | Creates video ideas informed by what's working | `generate_content` |
+| 1. Channel numbers | Views, watch time, subscribers, likes, comments and shares for the dates you choose | `fetch_youtube_analytics` |
+| 2. Top videos | Lists your best videos with views, watch time, likes and comments | `fetch_youtube_analytics` |
+| 3. Insights | Reads what Social Neuron has learned from your stored results | `get_performance_insights` |
+| 4. Best times | Ranks your top 5 posting times by average engagement | `get_best_posting_times` |
+| 5. Ideas | Drafts hooks or scripts based on the above | `generate_content` |
 
 ## Prompts Used
 
-> **Prompt 1**: Give me a health check on my YouTube channel and tell me what to create next
+> **Prompt 1**: Give me a health check on my YouTube channel for the last 30 days and suggest what to make next
 
-One prompt runs the full analysis pipeline.
+> **Prompt 2** (one video): Show me the numbers for this video: [video ID]
 
-> **Prompt 2** (deep dive): Why is my retention dropping after the 2-minute mark?
+> **Prompt 3** (action): Write 5 video hooks based on my best videos
 
-> **Prompt 3** (action): Create 5 video ideas based on my best-performing content
+## Good to Know
 
-## What Happens Under the Hood
-
-1. **`fetch_youtube_analytics`** pulls comprehensive channel data:
-   - Video-level metrics (views, likes, comments, shares)
-   - Audience retention curves
-   - Subscriber growth trends
-   - Traffic sources (search, suggested, browse)
-   - Click-through rates on thumbnails
-
-2. **`get_performance_insights`** analyzes patterns across your videos:
-   - Which content formats perform best (tutorial, review, vlog)
-   - Optimal video length for your audience
-   - Topic clusters that drive engagement
-   - Thumbnail and title patterns that increase CTR
-
-3. **`get_best_posting_times`** crunches your historical data:
-   - Peak viewing hours for your subscriber base
-   - Best days of the week for your niche
-   - Seasonal trends in your content category
-
-4. **`generate_content`** uses all insights to produce video ideas:
-   - Weighted toward your best formats and topics
-   - Timed for your peak engagement windows
-   - Includes title suggestions optimized for search and CTR
+- The tool does not return audience retention curves, click-through rates or traffic sources. Use YouTube Studio for those.
+- Insights and posting times need some published posts with results. A new account will have little to show.
 
 ## Try It Yourself
 
 ```bash
 # In Claude Code with the Social Neuron MCP server connected, paste:
-Give me a health check on my YouTube channel and tell me what to create next
+Give me a health check on my YouTube channel and suggest what to make next
 ```
 
 **Variations:**
-> Compare my last 10 videos — which format should I focus on?
+> Compare my top 10 videos. What do they have in common?
 >
-> What topics should I cover this month based on my analytics?
->
-> Plan my next 4 YouTube videos based on what's performing best
+> Show my daily views for last month
 
 ---
 

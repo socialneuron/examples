@@ -1,8 +1,8 @@
-# Automate Comment Moderation
+# Moderate YouTube Comments
 
-Monitor, classify, and respond to comments across all your platforms — flag spam, auto-reply to common questions, and surface high-value engagement.
+Read, sort and answer the comments on your YouTube videos: hide spam, reply to common questions, and pick out the ones that need you. Through an assistant, YouTube is the only platform supported today. The Social Neuron app also handles Instagram comments.
 
-> **Plan**: Pro | **Credits**: ~1-2 | **Requires**: 1+ connected platform | [Pricing](https://socialneuron.com/pricing)
+> **Plan**: Team | **Requires**: YouTube connected | [Pricing](https://socialneuron.com/pricing)
 
 ## Example Output
 
@@ -12,12 +12,12 @@ Comment Moderation Report — Last 24 Hours
 Total Comments: 47 | New: 12 | Replied: 8 | Flagged: 3
 
 High-Value (respond first):
-  1. @sarahdev on LinkedIn: "This is exactly what we need for our team.
-     How does pricing work for 10+ users?"
-     → Suggested reply: "Thanks Sarah! Our Team plan supports up to 25
+  1. @sarahdev: "This is exactly what we need for our team.
+     How does pricing work for 3 users?"
+     → Suggested reply: "Thanks Sarah! Our Team plan supports up to 3
         members — check out socialneuron.com/pricing for details."
 
-  2. @techreviewer on YouTube: "Great demo. Can this integrate with
+  2. @techreviewer: "Great demo. Can this integrate with
      our existing CMS?"
      → Suggested reply: "Yes! Social Neuron connects via MCP protocol..."
 
@@ -34,17 +34,17 @@ Questions (auto-replied):
 
 ```
 List Comments ──→ Classify ──→ Auto-Reply ──→ Flag for Review
-  (all platforms)   (spam,        (FAQ matches)   (high-value,
+  (YouTube)         (spam,        (FAQ matches)   (high-value,
                      question,                      complex)
                      compliment)
 ```
 
 | Step | What Happens | Tool |
 |------|-------------|------|
-| 1. List comments | Pulls recent comments across all connected platforms | `list_comments` |
+| 1. List comments | Pulls recent comments from your YouTube channel or one video | `list_comments` |
 | 2. Reply | Responds to comments with brand-appropriate messages | `reply_to_comment` |
 | 3. Moderate | Hides spam and low-quality comments | `moderate_comment` |
-| 4. Post | Proactively comment on relevant content | `post_comment` |
+| 4. Post | Adds a new comment to a video | `post_comment` |
 
 ## Prompts Used
 
@@ -58,25 +58,15 @@ One prompt triggers the full moderation pipeline.
 
 ## What Happens Under the Hood
 
-1. **`list_comments`** pulls comments from all connected platforms:
-   - Filters by date range, platform, or post
-   - Returns comment text, author, platform, and engagement metrics
-   - Identifies which comments are already replied to
+1. **`list_comments`** pulls comments from your channel:
+   - Returns recent comments across the channel, or for one video ID
+   - Includes the text, author, like count and reply count
 
-2. **`reply_to_comment`** generates and posts responses:
-   - Uses your Brand Brain voice for consistent tone
-   - Matches platform conventions (formal on LinkedIn, casual on TikTok)
-   - Includes relevant links or CTAs when appropriate
+2. **`reply_to_comment`** posts the reply Claude has written. Ask to see replies before they go out if you want to approve them first
 
-3. **`moderate_comment`** handles low-quality comments:
-   - Hides spam, self-promotion, and bot comments
-   - Flags potentially harmful content for manual review
-   - Preserves legitimate criticism and feedback
+3. **`moderate_comment`** changes a comment's moderation status. Claude decides which comments look like spam, so tell it what you want kept
 
-4. **`post_comment`** enables proactive engagement:
-   - Comment on relevant industry posts
-   - Thank users who share your content
-   - Join conversations in your niche
+4. **`post_comment`** adds a new top-level comment to a video
 
 ## Try It Yourself
 
@@ -90,7 +80,7 @@ Check my recent comments and handle them: reply to questions and hide spam
 >
 > Auto-reply to FAQ comments on my latest YouTube video
 >
-> Find and hide all spam comments across my platforms
+> Find and hide all spam comments on my channel
 
 ---
 
